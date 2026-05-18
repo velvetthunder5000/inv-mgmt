@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+
+# Vite cache
+client/.vite/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Playwright test artifacts
+.playwright-mcp/
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
